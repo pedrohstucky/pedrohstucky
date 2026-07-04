@@ -74,8 +74,7 @@ Gosto de transformar regras de negócio em soluções funcionais, organizadas e 
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=pedrohstucky&show_icons=true&theme=gruvbox&count_private=true&locale=pt-Br" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrohstucky&layout=compact&theme=gruvbox&locale=pt-Br" />
+  [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=pedrohstucky)](https://github.com/stats-organization/github-stats-extended)
 </p>
 
 ---
