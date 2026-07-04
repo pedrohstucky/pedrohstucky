@@ -1,6 +1,6 @@
 # Olá 👋, Meu nome é Pedro Stucky
 
-🚀 **Desenvolvedor Salesforce | Apex + LWC + Java**  
+🚀 **Desenvolvedor Salesforce | Apex + LWC + Java**
 
 Sou desenvolvedor em formação com foco em **Salesforce Development**, criando soluções com **Apex, Lightning Web Components, JavaScript** e **Java**.
 
@@ -58,8 +58,8 @@ Gosto de transformar regras de negócio em soluções funcionais, organizadas e 
 
 ### APIs & Integrações
 
-![REST API](https://img.shields.io/badge/REST_API-Integration-02569B?style=for-the-badge) 
-![SOAP API](https://img.shields.io/badge/SOAP_API-Enterprise-032D60?style=for-the-badge) 
+![REST API](https://img.shields.io/badge/REST_API-Integration-02569B?style=for-the-badge)
+![SOAP API](https://img.shields.io/badge/SOAP_API-Enterprise-032D60?style=for-the-badge)
 ![Salesforce Integrations](https://img.shields.io/badge/Salesforce-Integrations-00A1E0?style=for-the-badge)
 
 ### Ferramentas
@@ -73,16 +73,17 @@ Gosto de transformar regras de negócio em soluções funcionais, organizadas e 
 
 ## 📊 GitHub Stats
 
-<p align="left">
-  [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=pedrohstucky)](https://github.com/stats-organization/github-stats-extended)
-</p>
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=pedrohstucky&rank_icon=github&show_icons=true&include_all_commits=true&theme=prussian)](https://github-stats-extended.vercel.app/api?username=pedrohstucky&rank_icon=github&show_icons=true&include_all_commits=true&theme=prussian)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=pedrohstucky&layout=compact&langs_count=4&theme=prussian)](https://github-stats-extended.vercel.app/api/top-langs?username=pedrohstucky&layout=compact&langs_count=4&theme=prussian)
 
 ---
 
 ## 🚀 Filosofia
 
 > _"Código não é só sobre fazer algo funcionar.  
-> É sobre criar soluções que resolvem problemas reais, escalam com o negócio e geram valor."_  
+> É sobre criar soluções que resolvem problemas reais, escalam com o negócio e geram valor."_
+
 ---
 
 ⭐ Se algum projeto te ajudar, considere deixar uma estrela  
